@@ -173,6 +173,10 @@ python url_scrapper.py
 
 ---
 
+## A Quick Note on Scraper Disclaimers:
+
+- An open-source license governs how your code is shared, but it doesn't protect users from website Terms of Service (ToS) violations or rate-limiting. It is always good practice to include a standard disclaimer in your repository stating that the tool is provided for educational purposes and that users are responsible for complying with Daraz's terms.
+
 ## License
 
 Use and modify this project for personal or educational purposes.
